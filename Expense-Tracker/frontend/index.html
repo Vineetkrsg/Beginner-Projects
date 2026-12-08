@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Expense Tracker</h1>
+
+        <div class="input-section">
+
+            <input type="text" id="item" placeholder="Enter item name">
+
+            <input type="number" id="amount" placeholder="Enter amount spent">
+
+            <button onclick="addItem()">Add Item</button>
+
+        </div>
+
+        <div class="check_expenses">
+            <button onclick="checkExpenses()">Check Expenses</button>
+        </div>
+
+        <div class="total-expenses">
+
+            <div class="expense-list">
+                <h2>Your Expenses</h2>
+                <ul id="notesList"></ul>
+            </div>
+
+            <div class="expense-graph">
+                <h2>Expense Graph</h2>
+                <canvas id="expenseChart"></canvas>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
